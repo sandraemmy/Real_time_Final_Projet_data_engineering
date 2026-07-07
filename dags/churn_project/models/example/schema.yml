@@ -1,0 +1,26 @@
+version: 2
+
+sources:
+  - name: raw_source
+    database: PROD_DB  
+    schema: PUBLIC     
+    tables:
+      - name: customers
+        identifier: CUSTOMERS     
+      - name: subscriptions
+        identifier: SUBSCRIPTIONS 
+models:
+  - name: dim_customers
+    description: "Dimension table containing cleaned and verified customer profiles."
+    columns:
+      - name: customer_id
+        description: "Primary key of the customer."
+        data_tests:
+          - unique
+          - not_null
+
+  - name: fct_churn_events
+    description: "Fact table capturing historical churn events and behavior analytics."
+    columns:
+      - name: is_churned
+        description: "Binary KPI: 1 if the customer has canceled their subscription, 0 otherwise."

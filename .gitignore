@@ -1,0 +1,4 @@
+"data/bank_fraud.csv" 
+.venv/
+__pycache__/
+*.pyc

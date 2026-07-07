@@ -1,0 +1,32 @@
+[0m20:16:21.209853 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274B490CB60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274B4E6C530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274B6173F80>]}
+
+
+============================== 20:16:21.217834 | c05596d0-9e87-476d-b601-c02be9704299 ==============================
+[0m20:16:21.217834 [info ] [MainThread]: Running with dbt=1.11.11
+[0m20:16:21.217834 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\ngoing\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init churn_project', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:16:21.245517 [debug] [MainThread]: Starter project path: C:\Users\ngoing\Desktop\data_engineering\Capstone\.venv\Lib\site-packages\dbt\include\starter_project
+[0m20:16:21.277502 [info ] [MainThread]: 
+Your new dbt project "churn_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m20:16:21.277502 [info ] [MainThread]: Setting up your profile.
+[0m20:16:51.806384 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:16:51.806384 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:16:51.806384 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:34:16.411149 [info ] [MainThread]: Profile churn_project written to C:\Users\ngoing\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m20:34:16.423732 [debug] [MainThread]: Command `dbt init` succeeded at 20:34:16.411149 after 1075.39 seconds
+[0m20:34:16.423732 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274B78720F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274D14C1280>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000274CFCBA1E0>]}
+[0m20:34:16.423732 [debug] [MainThread]: Flushing usage events
+[0m20:34:16.945166 [debug] [MainThread]: An error was encountered while trying to flush usage events
